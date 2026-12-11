@@ -1,0 +1,17 @@
+# Core (always needed)
+pandas>=2.0
+numpy>=1.24
+SQLAlchemy>=2.0
+requests>=2.31
+
+# PostgreSQL driver (needed only when DATABASE_URL points at PostgreSQL)
+psycopg2-binary>=2.9
+
+# Optional: run the transform step on Spark with `--engine spark` (also needs Java 17+)
+# pyspark>=3.5
+
+# Tests
+pytest>=7.0
+
+# Dashboard (app.py). Altair, used for some charts, is installed with Streamlit.
+streamlit>=1.37
